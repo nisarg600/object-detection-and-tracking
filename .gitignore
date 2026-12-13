@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# YOLO model weights (auto-downloaded by Ultralytics on first run)
+*.pt
+
+# Generated tracking output videos
+assets/output/*.mp4
+!assets/output/.gitkeep
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
